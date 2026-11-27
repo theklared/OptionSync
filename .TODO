@@ -1,0 +1,5 @@
+
+- Add fallbacks for registry errors.
+- Add more flags.
+- Patch up the registry builder.
+- Create and switch to a proper Modrinth API wrapper

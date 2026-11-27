@@ -1,0 +1,35 @@
+[project]
+name = "optionsync"
+version = "1.0.0"
+description = "Synchronize Minecraft settings between instances."
+requires-python = ">=3.12"
+dependencies = [
+  "Requests>=2.34.2",
+  "httpx>=0.28.1",
+  "packaging>=26.2",
+  "platformdirs>=4.10.0",
+  "tomli_w>=1.2.0"
+]
+
+[project.scripts]
+optionsync = "main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 125
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "tab"
+line-ending = "auto"
+skip-magic-trailing-comma = false
+
+[tool.ruff.lint]
+preview = false
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["main"]

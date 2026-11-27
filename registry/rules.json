@@ -1,0 +1,24 @@
+{
+	"maps_to": [
+		{
+			"from": "soundCategory_music",
+			"standard": "music"
+		},
+		{
+			"from": "soundCategory_master",
+			"standard": "sound"
+		},
+		{
+			"from": "renderDistance",
+			"standard": "viewDistance"
+		},
+		{
+			"from": "maxFps",
+			"standard": "fpsLimit"
+		},
+		{
+			"from": "renderClouds",
+			"standard": "clouds"
+		}
+	]
+}
